@@ -1,0 +1,9 @@
+pyTelegramBotAPI
+MetaTrader5
+pandas
+ta
+schedule
+openai
+google-generativeai
+python-dotenv
+requests
